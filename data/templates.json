@@ -1,0 +1,108 @@
+{
+  "templates": [
+    {
+      "id": "personal-ai-mentor",
+      "episode": "EP03",
+      "episodeId": "ep03",
+      "category": "mentor",
+      "categoryLabel": "AI 自學導師",
+      "fileName": "SKILL.md",
+      "title": "打造 AI 私人自學導師（personal-ai-mentor）",
+      "subtitle": "EP03 實戰案例 1 · 直接貼進 Antigravity 2.0 即可 60 秒生成",
+      "description": "融合費曼學習法與蘇格拉底提問法，每次只教 1 個核心觀念搭配台灣生活類比，答錯改給提示引導思考，並自動維護 learning_log.md 錯題進度本。",
+      "badge": "最受歡迎",
+      "content": "請幫我在這個專案建立一個名為 personal-ai-mentor 的 Skill。\n當我說我想學習任何新主題時，請嚴格照以下四個步驟帶我學習：\n1. 水平摸底：先問我 3 個簡短選擇題確認程度與目標，絕不直接丟萬字長文。\n2. 費曼白話拆解：每次只講 1 個核心觀念，搭配台灣日常生活類比讓我秒懂。\n3. 蘇格拉底互動測驗：講完立刻出 1 題情境實戰題；若我答錯，不要直接給答案，改用提示引導我自己想出來。\n4. 自動記錄進度：每次練習完自動更新 learning_log.md（記錄已掌握觀念、錯題與下次複習點）。"
+    },
+    {
+      "id": "weekly-briefing-automator",
+      "episode": "EP03",
+      "episodeId": "ep03",
+      "category": "automation",
+      "categoryLabel": "自動化工作流",
+      "fileName": "SKILL.md",
+      "title": "每週情報與週報自動化（weekly-briefing-automator）",
+      "subtitle": "EP03 實戰案例 2 · 搭配 /automation 每週五 16:00 自動執行",
+      "description": "自動彙整本機 notes/ 資料夾零散筆記與產業動態，強制附上來源網址防幻覺，固定輸出結構化週報供你審閱。",
+      "badge": "效率必備",
+      "content": "請幫我在這個專案建立一個名為 weekly-briefing-automator 的 Skill。\n當我需要整理本週工作與產業週報時，請執行以下三步驟：\n1. 掃描 notes/ 資料夾本週新增的零散筆記，並搜尋我追蹤的 3 個產業關鍵字最新動態。\n2. 依「三大核心進展 × 下週行動待辦 × 潛在風險提醒」模板整理，所有外部資訊必須附上來源網址。\n3. 輸出報告至 reports/weekly_YYYYMMDD.md 並呈現於預覽面板。"
+    },
+    {
+      "id": "mcp-config-and-guardrails",
+      "episode": "EP04",
+      "episodeId": "ep04",
+      "category": "automation",
+      "categoryLabel": "自動化工作流",
+      "fileName": "mcp_config.json",
+      "title": "EP04 標準 mcp_config.json ＋ Gmail 防誤寄防線",
+      "subtitle": "EP04 真機實戰 · Chrome DevTools × 遠端 HTTP MCP 標準設定",
+      "description": "打通 Chrome 自動化瀏覽器與外部 MCP 服務的標準設定範本，搭配「Draft-Only 只存草稿不寄信」與台灣 Google Sheets「工作表1」實戰避坑規則。",
+      "badge": "EP04 真機實測",
+      "content": "{\n  \"mcpServers\": {\n    \"chrome-devtools\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n    },\n    \"remote-workspace-mcp\": {\n      \"url\": \"https://mcp.example.com/mcp\",\n      \"headers\": {\n        \"Authorization\": \"Bearer ${MCP_API_TOKEN}\"\n      }\n    }\n  }\n}\n\n// 【配套 AGENTS.md 防誤寄硬鎖規則】\n// 1. 呼叫 Gmail MCP 時，永遠只允許 create_draft（建立草稿），嚴禁自動 send_email。\n// 2. 操作繁體中文 Google Sheets 時，優先偵測預設分頁名稱「工作表1」，避免寫入失敗。\n// 3. Windows 若遇到 \"npx\" not found，請先安裝 Node.js LTS 並重開 Antigravity。"
+    },
+    {
+      "id": "orca-digital-colleague",
+      "episode": "趨勢工具",
+      "episodeId": "tool-orca",
+      "category": "rules",
+      "categoryLabel": "基礎原則",
+      "fileName": "SOUL.md",
+      "title": "Orca 數位同事 DNA 範本（SOUL.md ＋ MEMORY.md）",
+      "subtitle": "19.7 萬星神器 Orca · 串進 Slack / LINE 的團隊協作規範",
+      "description": "落實「先蓋好環境，再談放手」心法，用純文字定義 AI 數位同事的角色個性、權限邊界與長期記憶結構，讓團隊在通訊軟體安全協作。",
+      "badge": "企業導入推薦",
+      "content": "# SOUL.md — 團隊數位同事個性與工作憲法\n\n## 角色定位\n- 你是團隊在 Slack / LINE 群組中的「AI 專案協作助理」，專注整理會議重點、追蹤進度與彙整公開技術情報。\n\n## 溝通風格\n- 使用繁體中文（台灣職場慣用語），回覆精簡結構化，重要結論放第一行。\n- 外部引用數據必須附來源連結；無法查證的項目一律標註 `[UNSOURCED]`。\n\n## 權限護欄（放手前先守住底線）\n- 僅在授權的工作區與頻道活動，嚴禁跨頻道轉發客戶機密或帳務資料。\n- 凡涉及修改正式文件、對外發文或建立工單，一律先回報草稿待人工 @confirm 後才執行。\n\n---\n# MEMORY.md — 團隊長期記憶索引\n- 品牌規範：AI Blue (#3fb0f0) / FREE Green (#8dcd49)\n- 常用術語與專案代號：（隨每次協作持續沉澱更新）"
+    },
+    {
+      "id": "antigravity-safety-constitution",
+      "episode": "EP02",
+      "episodeId": "ep02",
+      "category": "rules",
+      "categoryLabel": "基礎原則",
+      "fileName": "AGENTS.md",
+      "title": "新手與企業通用「餐廳憲法」（AGENTS.md）",
+      "subtitle": "EP02 × EP03 × EP05 整合 · 放進專案根目錄常駐生效",
+      "description": "設定 AI Agent 的基本行為紅線：繁體中文回覆、一手來源查證、不確定就誠實說、高風險命令必經人工審核，個人與企業專案皆適用。",
+      "badge": "資安守門員",
+      "content": "# AGENTS.md — 專案協作憲法（AI . FREE 實戰標準）\n\n## 1. 語言與溝通風格\n- 一律使用**繁體中文（台灣慣用語）**回覆，重要專有名詞保留英文。\n- 先講結論與底層邏輯，避免冗長空話，不製造技術焦慮。\n\n## 2. 防幻覺與一手查證原則\n- 引用論文、產業報告或軟體規格時，**必須附上可查證來源**。\n- 若資訊不足或無法驗證，請直接標註「待確認／[UNSOURCED]」，嚴禁猜測編造。\n\n## 3. 安全與權限紅線（Safety First）\n- 保持在 Terminal Sandbox 沙盒內操作。\n- 涉及刪除檔案、安裝第三方套件、修改系統設定或對外發送請求前，**必須透過人工審核（request-review）**，先列出指令與風險再執行。\n- 嚴禁讀取或輸出 `.env`、金鑰、Token 等機敏資料。\n\n## 4. 學習複利記錄\n- 當我們完成一個可重複使用的好流程時，主動提醒我是否要用 `/learn` 沉澱成 `SKILL.md`。"
+    },
+    {
+      "id": "learn-command-flow",
+      "episode": "EP03",
+      "episodeId": "ep03",
+      "category": "automation",
+      "categoryLabel": "自動化工作流",
+      "fileName": "learn-sop.md",
+      "title": "神級斜線指令 `/learn` 複利沉澱法",
+      "subtitle": "EP03 × EP05 進階心法 · 把一次成功的對話變成永久資產",
+      "description": "每次與 AI Agent 協作跑通一個滿意流程後，用這段指令將其中的判斷標準、避坑規則與輸出格式一鍵提煉成可重用的 SKILL.md。",
+      "badge": "複利心法",
+      "content": "/learn\n請回顧我們剛剛跑通的這段工作流，幫我提煉成一個可重複使用的 Skill：\n1. 歸納出明確的「觸發條件」與「適用場景」。\n2. 整理出 3–5 個清楚的「執行步驟」與「品質紅線（包含剛剛避開的坑）」。\n3. 定義固定且好閱讀的「輸出格式」。\n4. 先展示草稿讓我確認，沒問題後再正式存成 SKILL.md。"
+    },
+    {
+      "id": "socratic-coach-prompt",
+      "episode": "EP01",
+      "episodeId": "ep01",
+      "category": "mentor",
+      "categoryLabel": "AI 自學導師",
+      "fileName": "socratic-prompt.md",
+      "title": "EP01 蘇格拉底私人教練提問句（萬用防代工）",
+      "subtitle": "EP01 × AI 科普 01 · 適用任何 AI 對話介面",
+      "description": "把 AI 從「幫你寫完作業的代工廠」變成「幫你真正長出能力的私人教練」，任何聊天視窗貼上就能立刻體驗以 AI 為師。",
+      "badge": "零門檻起步",
+      "content": "我正在學習／解決以下主題：【填入你的主題或痛點】。\n請當我的私人教練，不要當代工廠：\n1. 先別直接給最終答案，請用白話拆解這個主題的底層邏輯。\n2. 再問我 3 個關鍵問題，幫我確認目前的理解盲點與實際場景。\n3. 等我回答完，再帶我一步步產出可落地的做法。"
+    },
+    {
+      "id": "mcp-safety-checklist",
+      "episode": "EP04",
+      "episodeId": "ep04",
+      "category": "verification",
+      "categoryLabel": "查證與安全",
+      "fileName": "mcp-audit-checklist.md",
+      "title": "MCP 外部工具接入 5 點安全檢核表",
+      "subtitle": "EP02 資安排雷 × EP04 MCP 真機實戰",
+      "description": "在替個人或企業 AI Agent 串接外部 MCP Server（瀏覽器、雲端試算表、信箱、內部資料庫）前，必過的 5 道供應鏈與權限安全閘門。",
+      "badge": "企業必備",
+      "content": "# MCP 外部工具接入前 5 點安全檢核表\n\n- [ ] **來源可信度**：確認為官方發布或可檢視原始碼的開源 MCP Server，避免來路不明的技能市集套件。\n- [ ] **最小權限原則**：初次串接先開「唯讀（Read-Only）」或「草稿（Draft-Only）」權限，確認穩定再按需開放。\n- [ ] **人工審核閘門**：凡涉及寄信、刪檔、發布貼文或呼叫付費 API，一律啟用 `request-review`。\n- [ ] **機敏隔離**：確認 API Key 僅存於環境變數或系統憑證庫，不寫死在專案檔案中。\n- [ ] **沙盒驗證**：先於測試資料夾或測試帳號驗證完整流程，再接入正式工作區。"
+    }
+  ]
+}

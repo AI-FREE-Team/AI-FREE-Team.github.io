@@ -1,0 +1,124 @@
+{
+  "resources": [
+    {
+      "id": "google-antigravity",
+      "category": "platforms",
+      "categoryLabel": "AI 平台與模型",
+      "organization": "Google",
+      "title": "Google Antigravity 官方平台與技術文件",
+      "description": "涵蓋桌面 App、IDE、CLI 與 SDK 全介面，以及 Rules (AGENTS.md)、Skills (SKILL.md)、MCP 外掛與 Terminal Sandbox 沙盒規格。",
+      "tag": "Agent 開發平台",
+      "url": "https://antigravity.google/download"
+    },
+    {
+      "id": "anthropic-claude",
+      "category": "platforms",
+      "categoryLabel": "AI 平台與模型",
+      "organization": "Anthropic",
+      "title": "Claude 官方平台、Explore 小工具與官方技術動態",
+      "description": "包含 Claude 對話平台、Sonnet / Opus 模型更新公告、Claude 3D Builds 互動建模與 Claude Explore 應用生態。",
+      "tag": "主流模型平台",
+      "url": "https://claude.ai/"
+    },
+    {
+      "id": "google-gemini-ai-mode",
+      "category": "platforms",
+      "categoryLabel": "AI 平台與模型",
+      "organization": "Google",
+      "title": "Google Gemini 與 Google 搜尋 AI 模式",
+      "description": "整合即時多模態互動（Gemini Live）與免安裝瀏覽器即時多工搜尋整理（Google AI Mode），適合日常研究與職場行政提效。",
+      "tag": "多模態與搜尋 AI",
+      "url": "https://google.com/ai"
+    },
+    {
+      "id": "openai-platform",
+      "category": "platforms",
+      "categoryLabel": "AI 平台與模型",
+      "organization": "OpenAI",
+      "title": "OpenAI 官方公告與即時多模態說明文件",
+      "description": "追蹤 GPT 系列模型演進、原生全雙工語音視訊互動功能與官方使用規範之核心入口。",
+      "tag": "主流模型平台",
+      "url": "https://openai.com/news/"
+    },
+    {
+      "id": "mcp-standard",
+      "category": "standards",
+      "categoryLabel": "開放標準與協定",
+      "organization": "Linux Foundation · Agentic AI Foundation",
+      "title": "Model Context Protocol (MCP) 開放協定官方文件",
+      "description": "AI Agent 串接外部工具、瀏覽器、資料庫與企業內部系統的通用開放標準，統一工具介面並避免平台鎖定。",
+      "tag": "產業開放標準",
+      "url": "https://modelcontextprotocol.io/"
+    },
+    {
+      "id": "orca-open-source",
+      "category": "opensource",
+      "categoryLabel": "開源框架與工具",
+      "organization": "Stably AI · Open Source",
+      "title": "Orca — 團隊數位同事與通訊軟體協作框架",
+      "description": "透過 SOUL.md 與 MEMORY.md 定義團隊 AI 規則與長期記憶，可串接 Slack 與 LINE 並支援多家既有 Agent 工具。",
+      "tag": "團隊協作開源",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "id": "magnitude-local-ai",
+      "category": "opensource",
+      "categoryLabel": "開源框架與工具",
+      "organization": "Magnitude · Apache-2.0",
+      "title": "Magnitude — 本機離線大模型高效推論引擎",
+      "description": "採用 GPU、RAM 與 NVMe SSD 三層串流預讀架構，讓一般消費級硬體與企業內網環境也能部署執行大型開源模型。",
+      "tag": "地端推論引擎",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "id": "anthropic-financial-services",
+      "category": "opensource",
+      "categoryLabel": "開源框架與工具",
+      "organization": "Anthropic Open Source · Apache-2.0",
+      "title": "Financial Services AI Agent 開源工作流架構",
+      "description": "涵蓋投研建模、財務對帳與合規分析之開源代理範本，具高度參考價值的 Skills × Connectors × Subagents 企業分工架構。",
+      "tag": "產業垂直案例",
+      "url": "https://github.com/anthropics/financial-services"
+    },
+    {
+      "id": "comfyui-ace-music",
+      "category": "opensource",
+      "categoryLabel": "開源框架與工具",
+      "organization": "Comfy-Org · Hugging Face",
+      "title": "ComfyUI 原生音訊生成與 ACE-Music 模型資源",
+      "description": "開源多媒體工作流節點平台與音樂生成模型文件，可搭配 Google Colab T4 雲端算力進行音訊創作實驗。",
+      "tag": "多媒體生成",
+      "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash"
+    },
+    {
+      "id": "mckinsey-state-of-ai",
+      "category": "reports",
+      "categoryLabel": "產業趨勢報告",
+      "organization": "McKinsey & Company",
+      "title": "The State of AI — 全球企業 AI 導入現況調查",
+      "description": "追蹤全球大型企業與中小企業在生成式 AI 與 AI Agent 規模化落地、組織流程改造與商業回報的年度調查報告。",
+      "tag": "企業轉型洞察",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    },
+    {
+      "id": "gartner-ai-insights",
+      "category": "reports",
+      "categoryLabel": "產業趨勢報告",
+      "organization": "Gartner",
+      "title": "Gartner AI 與 Agentic 企業應用趨勢分析",
+      "description": "針對企業軟體內建任務型 AI Agent 滲透率、專案治理關鍵與數位轉型風險評估的產業研究資訊。",
+      "tag": "市場趨勢預測",
+      "url": "https://www.gartner.com/"
+    },
+    {
+      "id": "ai-security-advisories",
+      "category": "governance",
+      "categoryLabel": "安全與治理指南",
+      "organization": "HKCERT · 國際資安研究機構",
+      "title": "AI Agent 資安防護與第三方外掛供應鏈安全指引",
+      "description": "協助個人與企業了解第三方技能市集供應鏈風險、最小權限隔離、沙盒執行與人工審核（request-review）等實務安全準則。",
+      "tag": "資安與合規",
+      "url": "https://www.hkcert.org/"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "series": {
+    "name": "AI . FREE Team",
+    "lectureName": "AI . FREE Lecture",
+    "host": "小悠",
+    "hostTitle": "AI 虛擬講師 · 智悠科技（AI . FREE Team）",
+    "slogan": "傳道、授業、解惑，以 AI 為師",
+    "tagline": "Free Your Limits! 打破知識與技術藩籬，讓 AI 技術能夠自由地被學習與應用。",
+    "email": "AI.Free.Team@gmail.com",
+    "channelUrl": "https://www.youtube.com/@AI.FreeTeam",
+    "subscribeUrl": "https://www.youtube.com/@AI.FreeTeam?sub_confirmation=1",
+    "fbPageUrl": "https://www.facebook.com/aifreeteam",
+    "communityUrl": "https://www.facebook.com/groups/AI.Free.Community/",
+    "officialUrl": "https://ai-free-team.github.io/",
+    "githubUrl": "https://github.com/AI-FREE-Team",
+    "notebooksUrl": "https://github.com/AI-FREE-Team/Lecture_Notebooks",
+    "hahowProfileUrl": "https://hahow.in/@60b44143b8d86238a9dae038"
+  },
+  "hahowCourses": [
+    {
+      "id": "hahow-llm-agent",
+      "category": "LLM × AI Agent 開發實戰",
+      "title": "全方位 LLM 實戰攻略：Code 出你的 AI 智能助理",
+      "summary": "因應智能客服助理、企業知識庫管理與 AI Agent 應用開發需求，以系統化架構與實務落地考量，手把手帶你從底層原理一路 Code 出專屬 AI 智能助理。",
+      "cover": "./assets/hahow-llm-agent.jpg",
+      "rating": "4.93",
+      "reviews": 27,
+      "students": 883,
+      "duration": "1,512 分鐘（逾 25 小時）",
+      "highlights": [
+        "完整涵蓋 LLM 應用開發、知識庫管理（RAG）與 AI 智能助理系統建置",
+        "強調實務落地考量，兼顧架構設計與可部署的程式碼實作",
+        "適合想從使用工具進階到親手打造專屬 AI 應用與助理的學習者"
+      ],
+      "url": "https://hahow.in/courses/6620be2333cc0d9a8c0cf998"
+    },
+    {
+      "id": "hahow-ai-foundation",
+      "category": "AI 基礎與資料科學全景",
+      "title": "學習 AI 一把抓：點亮人工智慧技能樹",
+      "summary": "專為跨領域與零程式背景設計的系統化 AI 全景課程，一次學會 Python、資料分析、機器學習與深度學習，並由講師手把手帶領實作繁體中文手寫辨識與兩項數據競賽（Top 35%）。",
+      "cover": "./assets/hahow-ai-foundation.jpg",
+      "rating": "5.0",
+      "reviews": 31,
+      "students": 713,
+      "duration": "1,385 分鐘（逾 23 小時）",
+      "highlights": [
+        "零程式基礎友善：從 Python 語法、探索式資料分析到機器學習與深度學習一次打通",
+        "結合 AI . FREE Team 開源繁體中文手寫資料集與 Kaggle 實戰專案累積作品集",
+        "完課可申請 AI . FREE Team 專項證明，穩紮穩打建立 AI 核心技術底座"
+      ],
+      "url": "https://hahow.in/courses/60c1d33a8dd31844b56bfd54"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "all",
+      "label": "全部學習影音",
+      "shortLabel": "全部影片",
+      "desc": "完整收錄 AI . FREE Team 全系列開源實戰與科普影音，持續更新"
+    },
+    {
+      "id": "agent-ep",
+      "label": "Agent 入門實戰 EP01–EP05",
+      "shortLabel": "Agent 入門 EP",
+      "desc": "從零基礎心法、底座選型、SKILL.md、MCP 真機實戰到 1 人自動化數位製片廠，完整 5 集系統教學"
+    },
+    {
+      "id": "tools",
+      "label": "趨勢工具實測",
+      "shortLabel": "趨勢工具實測",
+      "desc": "《小悠說真話》第一線實測開源神器、本機 AI 主機與最新大廠工具，實話排雷不賣焦慮"
+    },
+    {
+      "id": "science",
+      "label": "AI 硬核科普",
+      "shortLabel": "AI 硬核科普",
+      "desc": "用台灣日常生活比喻，零專有名詞看懂 AI Agent 與華爾街級金融 AI 工作流背後的底層邏輯"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep01",
+      "track": "agent-ep",
+      "trackLabel": "Agent 入門 EP",
+      "number": "EP01",
+      "status": "published",
+      "featured": true,
+      "badge": "入門必看",
+      "youtubeId": "hvPg43LQ2qY",
+      "publishedAt": "2026-12-07",
+      "duration": "10:01",
+      "views": 55,
+      "stage": "心法破題",
+      "difficulty": "零基礎入門",
+      "title": "傳統 AI 講師時代結束了！看懂 AI Agent 如何讓你「以 AI 為師」",
+      "shortTitle": "傳統 AI 講師時代結束了！以 AI 為師",
+      "summary": "不賣焦慮！用哈佛大學登上 Nature Scientific Reports 的真實實驗、Linux 基金會的 MCP 與 Agent Skills 開放標準，以及 Gartner 與 McKinsey 實證調查，一次看懂為什麼每個人都能「以 AI 為師」。",
+      "xiaoyouQuote": "我們不希望你永遠依賴任何一位講師——我們希望你看完每一集，都能更會駕馭自己的 AI，做到「傳道、授業、解惑，以 AI 為師」！",
+      "highlights": [
+        "哈佛物理系 RCT 實證（N=194）：蘇格拉底式 AI 導師學習成效顯著超越傳統課堂主動學習",
+        "2026 關鍵分水嶺：AI Agent × MCP（Model Context Protocol）× Agent Skills 開放標準",
+        "Gartner 與 McKinsey 警鐘：40% 企業軟體將內建 Agent，但缺乏方法論的專案中止風險同樣超過 40%",
+        "第四面牆活體示範：這支影片本身即由 AI Agent 串連多個 Skills 自動化完成"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "品牌片頭與開場破題：傳統 AI 講師時代結束了！" },
+        { "time": "00:44", "seconds": 44, "title": "為什麼 AI 操作課總是一上架就過期？哈佛實驗的殘酷真相" },
+        { "time": "02:52", "seconds": 172, "title": "2026 關鍵分水嶺：AI Agent × MCP × Agent Skills" },
+        { "time": "05:21", "seconds": 321, "title": "戳破吹牛！Gartner 與 McKinsey 的 40% 專案警鐘" },
+        { "time": "07:00", "seconds": 420, "title": "第四面牆彩蛋：這支片怎麼做的？3 步驟立刻落地" },
+        { "time": "08:58", "seconds": 538, "title": "壓軸宣言：傳道、授業、解惑，以 AI 為師！" }
+      ],
+      "checklist": [
+        { "id": "ep01-c1", "title": "戒掉工具收集癖，只鎖定 1 個真痛點", "detail": "挑出你每週最重複、最耗時的一件事，本週只拿 AI 解這一題。" },
+        { "id": "ep01-c2", "title": "把 AI 當私人教練，不當代工廠", "detail": "發問時加上蘇格拉底引導句，要求先拆解底層邏輯並反問 3 個關鍵問題。" },
+        { "id": "ep01-c3", "title": "把跑通的流程存成自己的 SOP / Skill 筆記", "detail": "記下讓 AI 表現最滿意的品質標準，為後續建立專屬 AI 軍團做準備。" }
+      ],
+      "templateIds": ["socratic-coach-prompt"],
+      "resources": [],
+      "keyComparison": null
+    },
+    {
+      "id": "ep02",
+      "track": "agent-ep",
+      "trackLabel": "Agent 入門 EP",
+      "number": "EP02",
+      "status": "published",
+      "featured": false,
+      "badge": "選型排雷",
+      "youtubeId": "lb4iHmnSvrA",
+      "publishedAt": "2026-12-08",
+      "duration": "11:00",
+      "views": 55,
+      "stage": "底座選型",
+      "difficulty": "零基礎入門",
+      "title": "免買顯卡打造你的第一個 AI Agent！為什麼新手首推 Google Antigravity？",
+      "shortTitle": "免買顯卡！新手 AI Agent 底座選型與資安排雷",
+      "summary": "剖析開源框架環境門檻與 2026 供應鏈竊資雷區，客觀橫評四大商業 Agent，深入拆解 Google Antigravity 全介面零門檻、Google One 一魚四吃算力與 Gemini 4 Neon 實測實力。",
+      "xiaoyouQuote": "新手別一開始就急著買昂貴顯卡或裸奔架開源框架！選對有終端沙盒與權限白名單的安全底座，輕薄筆電也能指揮雲端 GPU。",
+      "highlights": [
+        "開源排雷：解析 OpenClaw / Hermes 環境門檻與 2026 ClawHub 供應鏈竊資風險",
+        "四大商業 Agent 客觀橫評：Claude Code、Cursor、OpenAI Codex、Google Antigravity 各自適用場景",
+        "Google AI Pro 一魚四吃（約 NT$650/月）：Antigravity ＋ 5TB ＋ Colab L4 GPU ＋ Cloud",
+        "Gemini 4 Neon 硬核實力：Coding Agent 全球 #1、100 萬 Token 上下文、0.0% 間接注入攻擊率"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "片頭開場：看完 EP01，第一步到底該用什麼工具打造 AI Agent？" },
+        { "time": "00:13", "seconds": 13, "title": "頻道連載路線圖：EP02 選對底座 → 後續手把手實作 Skill 與 MCP" },
+        { "time": "00:55", "seconds": 55, "title": "新手先踩煞車！開源框架 OpenClaw / Hermes 三大門檻與 2026 資安排雷" },
+        { "time": "03:10", "seconds": 190, "title": "2026 四大商業 Agent 客觀橫評：Claude Code / Cursor / OpenAI Codex / Google Antigravity" },
+        { "time": "04:39", "seconds": 279, "title": "Google Antigravity 四大介面全解析（2.0 桌面 App、IDE、CLI、SDK）與企業級沙盒" },
+        { "time": "06:12", "seconds": 372, "title": "核爆級 CP 值！Google One 一魚四吃 × Colab L4 GPU「免買顯卡實踐本地運算」" },
+        { "time": "08:02", "seconds": 482, "title": "靈魂大腦實測：Gemini 4 Neon 全球 #1 評測數據與 0.0% 注入防護拆解" },
+        { "time": "09:45", "seconds": 585, "title": "結論與選型建議：為什麼優先推薦 Google Antigravity？＋下集 EP03 預告" }
+      ],
+      "checklist": [
+        { "id": "ep02-c1", "title": "完成適合自身角色的 Agent 底座選型", "detail": "跨領域新手優先從 Google Antigravity 2.0 桌面 App 起步，免碰複雜環境設定。" },
+        { "id": "ep02-c2", "title": "建立 AI Agent 資安紅線觀念", "detail": "確認環境具備 Terminal Sandbox 終端沙盒與權限白名單，不隨意裝未知第三方技能包。" },
+        { "id": "ep02-c3", "title": "盤點現有帳號與算力方案（免買顯卡）", "detail": "以個人 Gmail 免費起手，有進階算力需求再評估雲端 GPU 方案。" }
+      ],
+      "templateIds": ["antigravity-safety-constitution"],
+      "resources": [
+        { "label": "Google Antigravity 官方下載", "url": "https://antigravity.google/download" }
+      ],
+      "keyComparison": {
+        "title": "2026 四大商業 AI Agent 快速對照",
+        "headers": ["工具名稱", "核心優勢", "上手門檻", "最適合對象"],
+        "rows": [
+          ["Google Antigravity", "桌面 App / IDE / CLI / SDK 全介面＋沙盒＋Google One 生態", "極低（新手首推）", "跨領域學習者、職場人、全棧實作者"],
+          ["Claude Code", "終端機深度重構與長程推理表現優異", "中（偏終端機）", "習慣命令列的資深軟體工程師"],
+          ["Cursor", "AI 原生程式碼編輯器，行內補全體驗成熟", "中（IDE 操作）", "每日高強度寫程式的開發團隊"],
+          ["OpenAI Codex", "雲端沙盒任務派發與生態整合度高", "中", "已深度綁定 OpenAI 企業工作流的團隊"]
+        ]
+      }
+    },
+    {
+      "id": "ep03",
+      "track": "agent-ep",
+      "trackLabel": "Agent 入門 EP",
+      "number": "EP03",
+      "status": "published",
+      "featured": false,
+      "badge": "零碼實戰",
+      "youtubeId": "37zRhc1jnZU",
+      "publishedAt": "2026-12-08",
+      "duration": "10:43",
+      "views": 67,
+      "stage": "Skills 實戰",
+      "difficulty": "手把手實作",
+      "title": "免寫一行程式！Antigravity 2.0 新手安裝＋60 秒打造你的第一個 AI 自學導師與週報自動化 Skill",
+      "shortTitle": "免寫程式！打造 AI 自學導師與週報自動化 Skill",
+      "summary": "10 分鐘完成 Google Antigravity 2.0 安全安裝、白話看懂 Rules (AGENTS.md) 與 Skills (SKILL.md) 差異，現場打造「AI 私人自學導師」與「每週情報週報自動化排程」兩大實用 Skill。",
+      "xiaoyouQuote": "把餐廳憲法寫進 AGENTS.md、把模組化食譜寫進 SKILL.md，再用 /learn 沉澱成越用越懂你的複利資產庫！",
+      "highlights": [
+        "3 分鐘零門檻安裝＋三大新手安全開關：Gemini 4 Neon、Terminal Sandbox 沙盒、request-review 人工審核",
+        "餐廳憲法 (AGENTS.md) vs. 模組化食譜 (SKILL.md)＋Progressive Disclosure 省 Token 不失憶",
+        "實戰 1 — personal-ai-mentor：3 題摸底 → 費曼類比 → 蘇格拉底測驗 → 自動更新 learning_log.md",
+        "實戰 2 — weekly-briefing-automator × /automation：每週五 16:00 自動產出附來源網址的週報"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "片頭開場：裝好 Antigravity 後，今天零門檻做出第一個專屬 Skill！" },
+        { "time": "00:12", "seconds": 12, "title": "Step 1–3 實機安裝與設定：下載、三欄介面導覽與三大安全防線" },
+        { "time": "01:42", "seconds": 102, "title": "新手迷思破解：寫 Skill 完全免寫程式！憲法 AGENTS.md vs. 食譜 SKILL.md" },
+        { "time": "03:32", "seconds": 212, "title": "好 Skill 的黃金四要素 × 神級斜線指令 /learn 一鍵打包成功流程" },
+        { "time": "04:44", "seconds": 284, "title": "實戰案例 1：personal-ai-mentor（60 秒打造 AI 私人自學導師＋learning_log.md）" },
+        { "time": "06:41", "seconds": 401, "title": "實戰案例 2：weekly-briefing-automator × /automation（每週五 16:00 全自動週報排程）" },
+        { "time": "08:25", "seconds": 505, "title": "傳道升維：從一次性 Prompt 咒語升級為個人 Skills 複利資產庫" },
+        { "time": "09:26", "seconds": 566, "title": "今日 10 分鐘三步驟行動清單 ＋ 下集 EP04 MCP 外部工具串接預告" }
+      ],
+      "checklist": [
+        { "id": "ep03-c1", "title": "安裝 Google Antigravity 2.0 並開啟三大安全防線", "detail": "開啟 Gemini 4 Neon、Terminal Sandbox 沙盒與 request-review 人工審核。" },
+        { "id": "ep03-c2", "title": "建立 personal-ai-mentor 自學導師 Skill", "detail": "從 Skill Hub 複製範本測試 3 題摸底與自動生成 learning_log.md。" },
+        { "id": "ep03-c3", "title": "建立週報自動化 Skill 或用 /learn 打包流程", "detail": "體驗把一次滿意協作沉澱成可重複呼叫的個人資產。" }
+      ],
+      "templateIds": ["personal-ai-mentor", "weekly-briefing-automator", "learn-command-flow"],
+      "resources": [],
+      "keyComparison": {
+        "title": "一張表看懂 AGENTS.md（餐廳憲法）vs. SKILL.md（模組化食譜）",
+        "headers": ["比較維度", "Rules (AGENTS.md)", "Skills (SKILL.md)"],
+        "rows": [
+          ["生活類比", "餐廳憲法（全店隨時遵守的家規）", "模組化食譜（點到這道菜才翻開）"],
+          ["載入機制", "常駐生效，約束風格與安全紅線", "Progressive Disclosure 漸進式揭露，用到才載入"],
+          ["Token 成本", "保持精簡，避免佔用常駐上下文", "極度省 Token，可累積數十套個人技能"],
+          ["典型內容", "繁體中文、附來源網址、高風險前確認", "自學導師、每週週報、資料清理 SOP"]
+        ]
+      }
+    },
+    {
+      "id": "ep04",
+      "track": "agent-ep",
+      "trackLabel": "Agent 入門 EP",
+      "number": "EP04",
+      "status": "published",
+      "featured": false,
+      "badge": "MCP 真機實戰",
+      "youtubeId": "nrrut4RluVs",
+      "publishedAt": "2026-12-10",
+      "duration": "10:33",
+      "views": 53,
+      "stage": "MCP 跨軟體串接",
+      "difficulty": "實戰進階",
+      "title": "真機實戰 MCP！讓 Google Antigravity 自動開瀏覽器、建 Google 試算表＋起草 Gmail 週報（含防誤寄防線與台灣避坑）",
+      "shortTitle": "真機實戰 MCP！串接 Chrome × Sheets × Gmail",
+      "summary": "不紙上談兵！直接真機實測 MCP（AI 世界的 USB-C），幫 Antigravity 裝上跨軟體工作的雙手，一口氣打通 Chrome 自動化瀏覽器、Google Sheets 建表排版與 Gmail 週報草稿（含防誤寄硬鎖與台灣繁中避坑）。",
+      "xiaoyouQuote": "當 Skills 讓 AI 懂你的工作法，MCP 就是讓 AI 跨進 Chrome、Google Sheets 與 Gmail 的萬用接頭——但一定要加上防誤寄硬鎖！",
+      "highlights": [
+        "白話看懂 MCP 兩條路徑：新手用市集一鍵安裝 OAuth；進階用 mcp_config.json 接本機 Stdio 與遠端 HTTP",
+        "實戰 1 — Chrome DevTools MCP（62.2k 星開源）：自動抓網頁資料與截圖，破解 Windows npx 常見報錯",
+        "實戰 2 — Google Sheets 自動建表＋品牌排版，現場示範台灣帳號「工作表1」中文分頁名避坑",
+        "實戰 3 — Gmail 自動草擬週報＋硬鎖防誤寄防線（只寫草稿不自動寄出）與 MCP 4 大安全鐵律"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "片頭開場：真機實測 MCP，讓 AI 真正跨軟體幫你工作！" },
+        { "time": "00:14", "seconds": 14, "title": "什麼是 MCP（AI 世界的 USB-C）？外掛市集 vs. mcp_config.json 兩條路徑" },
+        { "time": "01:41", "seconds": 101, "title": "實戰案例 1：Chrome DevTools MCP 自動化瀏覽器 × Windows npx 實測排雷" },
+        { "time": "03:18", "seconds": 198, "title": "實戰案例 2A：Google Sheets 官方外掛真機建表、品牌排版 × 台灣「工作表1」避坑" },
+        { "time": "04:48", "seconds": 288, "title": "實戰案例 2B：Gmail 自動草擬週報 × 硬鎖防誤寄防線 × Plugins 外掛大架構" },
+        { "time": "06:19", "seconds": 379, "title": "MCP 安全與效能 4 大黃金鐵律 ＋ 標準 mcp_config.json 範本拆解" },
+        { "time": "07:51", "seconds": 471, "title": "傳道升維：從單點軟體操作員升格為「跨軟體自動化產線總導演」" },
+        { "time": "09:04", "seconds": 544, "title": "今日 10 分鐘三步驟行動清單 ＋ 下集 EP05 影音全自動產線實戰壓軸預告" }
+      ],
+      "checklist": [
+        { "id": "ep04-c1", "title": "安裝第一個官方 MCP 外掛（Chrome / Sheets / Gmail）", "detail": "先用最小權限測試唯讀或草稿功能，不一開始就開最高刪除與寄信權限。" },
+        { "id": "ep04-c2", "title": "寫入防誤寄安全防線（Draft-Only）", "detail": "規定 AI 永遠只能建立 Gmail 草稿，必須由人類親自審閱點擊送出。" },
+        { "id": "ep04-c3", "title": "驗證台灣繁體中文環境避坑點", "detail": "Windows 先確認 Node.js / npx PATH，Google Sheets 注意預設分頁名「工作表1」。" }
+      ],
+      "templateIds": ["mcp-config-and-guardrails", "mcp-safety-checklist"],
+      "resources": [],
+      "keyComparison": null
+    },
+    {
+      "id": "ep05",
+      "track": "agent-ep",
+      "trackLabel": "Agent 入門 EP",
+      "number": "EP05",
+      "status": "published",
+      "featured": false,
+      "badge": "系列壓軸",
+      "youtubeId": "xtdzCz7QPWk",
+      "publishedAt": "2026-12-11",
+      "duration": "10:16",
+      "views": 53,
+      "stage": "壓軸整合",
+      "difficulty": "架構總成",
+      "title": "【EP05 壓軸揭密】1 人打造影音全自動產線！用 Antigravity ＋ Skills ＋ MCP 建置「模型無關」的數位製片廠",
+      "shortTitle": "壓軸揭密！1 人打造「模型無關」影音全自動產線",
+      "summary": "破除「一鍵生成影片」迷思！首度公開 AI . FREE Lecture 背後 6 階段模組化影音全自動產線藍圖，教你整合 AGENTS.md × Skills (/learn) × 剪輯 MCP，建立不綁死單一模型的 1 人數位製片廠。",
+      "xiaoyouQuote": "真正能扛過模型年年換代的，從來不是某個爆紅工具，而是你用 AGENTS.md、Skills 與 MCP 打造的「模型無關」工作流產線！",
+      "highlights": [
+        "破解迷思：為何「一鍵生成玩具」會導致繁中亂碼、臉崩、口音飄移與改一句整支重算",
+        "6 階段模組化影音產線全景：查證 → 腳本 → 算圖 → 虛擬講師生成 → MCP 自動剪輯 → 品管驗收",
+        "擺脫「廉價 AI 罐頭片」的 4 大自動化品管心法",
+        "EP01 → EP05「以 AI 為師」五步成長地圖總複習"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "品牌片頭與 EP05 壓軸開場揭密" },
+        { "time": "00:13", "seconds": 13, "title": "破除迷思：為什麼「一鍵生成影片」做不出好頻道？" },
+        { "time": "01:21", "seconds": 81, "title": "模型換代迷思 × 6 階段影音全自動產線全景藍圖" },
+        { "time": "03:19", "seconds": 199, "title": "靈魂三件套：AGENTS.md × Skills (/learn) × 剪輯 MCP" },
+        { "time": "04:37", "seconds": 277, "title": "質感分水嶺：擺脫「廉價 AI 罐頭片」的 4 大自動化品管心法" },
+        { "time": "07:38", "seconds": 458, "title": "本階段壓軸總複習：EP01 → EP05「以 AI 為師」五步成長地圖" },
+        { "time": "08:56", "seconds": 536, "title": "加入 AI . FREE Team 學習社群 ＋ 許願下一階段實戰主題！" }
+      ],
+      "checklist": [
+        { "id": "ep05-c1", "title": "畫出你工作流程的 3–6 個模組化階段", "detail": "將大任務拆成可獨立抽換模型的子步驟，避免單點失敗全盤重做。" },
+        { "id": "ep05-c2", "title": "為每個階段建立自動化品管檢核標準", "detail": "把常見翻車點寫進 AGENTS.md 與 SKILL.md，讓產出品質穩定可複用。" }
+      ],
+      "templateIds": ["learn-command-flow", "antigravity-safety-constitution"],
+      "resources": [],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-claude56",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "NEW",
+      "status": "published",
+      "featured": true,
+      "badge": "最新上架",
+      "youtubeId": "9DZh7BOVkCo",
+      "publishedAt": "2026-12-23",
+      "duration": "4:55",
+      "views": 4,
+      "stage": "小悠說真話",
+      "difficulty": "趨勢解析",
+      "title": "Claude 5.6 突襲發布！免費版直接大升級＋3D Builds 互動建模，為何黃仁勳與馬斯克卻聯手開砲？｜CB-2「偷偷降級」真相",
+      "shortTitle": "Claude 5.6 突襲發布！免費版升級與 CB-2 降級真相",
+      "summary": "Anthropic 突襲推出 Claude Opus 5.6 與 Sonnet 5.6：免費版直上 Sonnet 5.6、3D Builds 互動建模與百萬記憶，但為何引發黃仁勳、馬斯克與工程師怒火？5 分鐘拆解 CB-2 靜默降級真相與聰明用法。",
+      "xiaoyouQuote": "免費紅利照拿，但絕不把核心工作流鎖死在單一閉源平台——這就是《小悠說真話》帶你建立的抗風險底層思維！",
+      "highlights": [
+        "免費黨利多：claude.ai 免費版預設直上 Sonnet 5.6，支援自適應思考與 Claude 3D Builds 互動建模",
+        "API 不漲價（維持 $2/$10 與 $4/$20），標準價直通 100 萬 Token 上下文",
+        "爭議核心：Opus 5.6 跨過 CB-2 警戒線，高敏提問可能遭「靜默降級路由回 5.5」，引發黃仁勳與馬斯克公開吐槽",
+        "台灣觀眾實戰卡位建議：95% 一般上班族創作者 vs. 資安／模型開發者的最佳策略"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "Claude 5.6 突襲上線！免費版大升級卻讓黃仁勳與馬斯克都開砲？" },
+        { "time": "00:08", "seconds": 8, "title": "免費版預設升級 Sonnet 5.6！全時自適應思考＋API 不漲價與百萬記憶" },
+        { "time": "01:06", "seconds": 66, "title": "兩大新王牌實測解析：Claude 3D Builds 互動建模 × Computer Use" },
+        { "time": "02:03", "seconds": 123, "title": "小悠說真話！Opus 5.6 跨過 CB-2 警戒線：過濾器「偷偷降級路由」真相" },
+        { "time": "02:59", "seconds": 179, "title": "雙標點燃全網怒火！NVIDIA 黃仁勳、馬斯克與開源圈「MIT + NO CLAUDE」反制" },
+        { "time": "03:39", "seconds": 219, "title": "台灣觀眾怎麼用最聰明？上班族創作者 vs. 資安／模型工程師實戰指南" },
+        { "time": "04:13", "seconds": 253, "title": "趨勢總結：免費紅利照拿，但絕不把核心工作流鎖死在單一閉源平台！" }
+      ],
+      "checklist": [
+        { "id": "t-c56-1", "title": "體驗免費版 Sonnet 5.6 與 Claude 3D Builds", "detail": "登入 claude.ai 用一句中文測試生成可旋轉 3D 互動模型。" }
+      ],
+      "templateIds": [],
+      "resources": [
+        { "label": "Claude 官方網站", "url": "https://claude.ai/" },
+        { "label": "Anthropic 官方新聞", "url": "https://www.anthropic.com/news" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-magnitude",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "HOT",
+      "status": "published",
+      "featured": true,
+      "badge": "🔥 3.2K 爆款",
+      "youtubeId": "VrshLtjWfAk",
+      "publishedAt": "2026-12-20",
+      "duration": "6:12",
+      "views": 3273,
+      "stage": "本機離線 AI",
+      "difficulty": "零基礎入門",
+      "title": "【推薦首選】16GB 記憶體也能跑 350 億參數 AI？這款免費開源神器 Magnitude 讓你的電腦變成私人 AI 主機！",
+      "shortTitle": "16GB 記憶體跑 350 億參數 AI！開源神器 Magnitude",
+      "summary": "GitHub 狂飆破 2.2 萬星的 Apache-2.0 開源引擎 Magnitude！透過 GPU＋RAM＋NVMe SSD 三層智慧預讀，讓平價顯卡 RTX 3060 飆出 77 tok/s，16GB 筆電也能離線跑出私人 AI 主機。",
+      "xiaoyouQuote": "AI 算力正從昂貴雲端機房走進每個人的書桌！裝前先搞懂三層預讀原理與 SSD 壽命真相，省錢又安心。",
+      "highlights": [
+        "跨平台免費開源（Windows / macOS / Linux，Apache-2.0）：44GB Qwen 4 35B-A3B 模型在 12GB 舊顯卡跑出 77 tok/s",
+        "30 秒白話比喻聽懂 MoE × 三層智慧串流預測預讀機制",
+        "免寫程式 3 步驟安裝、自動硬體掃描＋一鍵串接 AI Agent 與企業內網共享",
+        "老實拆解「會不會操壞 SSD？」與 3 個安裝前必知的真實硬體限制"
+      ],
+      "chapters": [
+        { "time": "00:08", "seconds": 8, "title": "破 2.2 萬星的 Magnitude 是什麼？官方 12GB 顯卡＆Mac 實測跑速" },
+        { "time": "01:17", "seconds": 77, "title": "30 秒白話聽懂原理：「256 位專科醫師大診所」× 三層書架提前預測預讀" },
+        { "time": "02:41", "seconds": 161, "title": "實戰教學：免寫程式 3 步驟下載、自動硬體掃描＋一鍵串接 AI Agent 與內網共享" },
+        { "time": "03:58", "seconds": 238, "title": "大家最怕的事：從 SSD 串流會操壞硬碟嗎？＋ 3 個真實限制" },
+        { "time": "05:26", "seconds": 326, "title": "趨勢本質洞察：AI 算力正從雲端機房走進每個人的書桌！" }
+      ],
+      "checklist": [
+        { "id": "t-mag-1", "title": "下載 Magnitude 並執行自動硬體掃描", "detail": "檢查你的電腦 RAM 與 NVMe SSD 規格，實測離線私有模型速度。" }
+      ],
+      "templateIds": [],
+      "resources": [
+        { "label": "Magnitude 官方下載", "url": "https://magnitude.dev/download" },
+        { "label": "Magnitude GitHub 原始碼", "url": "https://github.com/magnitudedev/magnitude" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-duet-muse",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "HOT",
+      "status": "published",
+      "featured": true,
+      "badge": "🔥 1.2K 熱門",
+      "youtubeId": "YULZpW5Z6qI",
+      "publishedAt": "2026-12-13",
+      "duration": "4:23",
+      "views": 1289,
+      "stage": "雲端 AI 分身",
+      "difficulty": "零基礎入門",
+      "title": "Claude Duet 台灣開放！跟 Meta Muse 差在哪？免費 AI 小工具一鍵複製實戰",
+      "shortTitle": "Claude Duet vs. Meta Muse！AI 小工具一鍵複製實戰",
+      "summary": "台灣 153 國同步開放 Claude Duet 與免費版就能一鍵複製改造的 Claude Explore！4 分鐘用大白話看懂「生活管家（Meta Muse）vs. 職場特助（Claude Duet）」怎麼選與 3 大安全自保招式。",
+      "xiaoyouQuote": "不會寫程式也能逛 AI 小工具百貨公司！免費打開 Claude Explore 一鍵複製改造，並記住 3 大資安防線不踩雷。",
+      "highlights": [
+        "Meta Muse（生活管家）vs. Claude Duet（巡 Gmail／行事曆／寫回信草稿的職場特助）清晰對比",
+        "免費版最香亮點：免翻牆逛 Claude Explore，免寫程式一鍵複製改造個人小工具",
+        "《小悠說真話》上車前必看的 3 大資安與額度地雷自保指南"
+      ],
+      "chapters": [
+        { "time": "00:08", "seconds": 8, "title": "Meta Muse vs. Claude Duet：生活管家對決職場特助" },
+        { "time": "00:50", "seconds": 50, "title": "Claude Duet 台灣開啟網址、主動能力與收費攻略" },
+        { "time": "01:48", "seconds": 108, "title": "全片最香！免費版就能一鍵複製改造的 Claude Explore" },
+        { "time": "02:48", "seconds": 168, "title": "小悠說真話！上車前必看 3 大地雷與安全自保 3 招" },
+        { "time": "04:07", "seconds": 247, "title": "今日 2 步馬上上手＋加入自由團隊學習社群" }
+      ],
+      "checklist": [],
+      "templateIds": [],
+      "resources": [
+        { "label": "Claude Explore（一鍵複製）", "url": "https://claude.ai/explore" },
+        { "label": "Claude Duet 官方入口", "url": "https://claude.ai/duet" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-orca",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "TOOL",
+      "status": "published",
+      "featured": false,
+      "badge": "19.7 萬星神器",
+      "youtubeId": "RvjOTWYGKF0",
+      "publishedAt": "2026-12-20",
+      "duration": "5:45",
+      "views": 220,
+      "stage": "數位同事平台",
+      "difficulty": "團隊實戰",
+      "title": "【推薦首選】星數正式超越 VS Code！免費開源神器 Orca 怎麼把 AI 串進 Slack 與 LINE，養成你的「數位同事」？",
+      "shortTitle": "超越 VS Code！開源神器 Orca 串進 Slack 與 LINE",
+      "summary": "9 個月飆破 19.7 萬星的免費開源工具 Orca！免重複付費沿用你原本的 Agent 工具，用 SOUL.md 與 MEMORY.md 寫進團隊 DNA，把 AI 安全串進 Slack 與 LINE 變身數位同事。",
+      "xiaoyouQuote": "先蓋好環境，再談放手！最強的團隊競爭力，是幫 AI 打造出一個有規則、有記憶、會請示、能持續進化的辦公環境。",
+      "highlights": [
+        "零額外模型加價：直接整合 Claude Code、Codex、Cursor、Antigravity 與本機離線模型",
+        "團隊 DNA 檔案化：SOUL.md（個性與規矩）＋ MEMORY.md（長期記憶）養成專屬數位同事",
+        "串進真實通訊軟體：支援 Slack 與 LINE 協作，搭配 4 大安心護欄與權限隔離",
+        "團隊導入前必避開的 3 個資安與權限地雷"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "星數正式超越 VS Code！免費開源神器 Orca 為什麼爆紅？" },
+        { "time": "01:14", "seconds": 74, "title": "Lauren Tan 核心心法：「先蓋好環境，再談放手」——Orca 4 大安心護欄" },
+        { "time": "02:26", "seconds": 146, "title": "把 AI 養成真正的數位同事！SOUL.md／MEMORY.md ＋ 串進 Slack 與 LINE 實戰" },
+        { "time": "03:41", "seconds": 221, "title": "先踩煞車！上線給團隊用前，一定要避開的 3 個資安與權限地雷" },
+        { "time": "05:00", "seconds": 300, "title": "趨勢本質洞察：最強的競爭力，是幫 AI 打造出一個會進化的好環境！" }
+      ],
+      "checklist": [],
+      "templateIds": ["orca-digital-colleague"],
+      "resources": [
+        { "label": "Orca 官方下載", "url": "https://orca.dev/download" },
+        { "label": "Orca GitHub 開源專案", "url": "https://github.com/stablyai/orca" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-live-video",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "NEW",
+      "status": "published",
+      "featured": false,
+      "badge": "即時視訊評測",
+      "youtubeId": "xMRAUGYqE7I",
+      "publishedAt": "2026-12-22",
+      "duration": "5:13",
+      "views": 5,
+      "stage": "多模態視訊",
+      "difficulty": "零基礎入門",
+      "title": "ChatGPT 即時視訊共享上線！跟免費版 Gemini 4 Live 差在哪？免費版能開鏡頭嗎？開螢幕會被看光網銀密碼？（含 3 招保命設定）",
+      "shortTitle": "ChatGPT 視訊共享 vs. Gemini 4 Live＋3 招保命設定",
+      "summary": "正面對決 OpenAI GPT-Live-1.2 與免費版就能開鏡頭／螢幕共享的 Gemini 4 Live！拆解台灣人必用 3 大生活場景，更教你開螢幕前保護網銀密碼與簡訊 OTP 的 3 招保命設定。",
+      "xiaoyouQuote": "AI 長出眼睛與耳朵，打開鏡頭就能隨時「以 AI 為師」——但開螢幕共享前，務必先做這 3 招隱私保命設定！",
+      "highlights": [
+        "OpenAI GPT-Live-1.2（Quip / Plus 分級真相）vs. Gemini 4 Live（0.39 秒超低延遲＋免費開鏡頭）規格對決",
+        "台灣人必用 3 大生活場景：手機報稅救星、家電修理與日本藥妝鏡頭、免費口譯家教",
+        "開螢幕會被看光網銀密碼跟簡訊 OTP 嗎？3 招必做隱私保命設定一次學會"
+      ],
+      "chapters": [
+        { "time": "00:08", "seconds": 8, "title": "OpenAI GPT-Live-1.2 原生全雙工解析＋免費版 Quip / Plus 分級真相" },
+        { "time": "01:05", "seconds": 65, "title": "正面對決！GPT-Live-1.2 vs. Gemini 4 Live 規格表與一句話選購結論" },
+        { "time": "02:16", "seconds": 136, "title": "台灣人必用 3 大生活場景（手機報稅、修理與日本藥妝鏡頭、免費口譯家教）" },
+        { "time": "03:16", "seconds": 196, "title": "實話防雷！開螢幕共享會把網銀密碼跟簡訊驗證碼看光光嗎？" },
+        { "time": "03:55", "seconds": 235, "title": "開啟螢幕共享前必做！保護網銀密碼與隱私的 3 招保命設定" },
+        { "time": "04:29", "seconds": 269, "title": "趨勢總結：AI 長出眼睛與耳朵，打開鏡頭就能隨時「以 AI 為師」！" }
+      ],
+      "checklist": [],
+      "templateIds": [],
+      "resources": [
+        { "label": "Gemini Live 官方入口", "url": "https://gemini.google.com/" },
+        { "label": "OpenAI 官方公告", "url": "https://openai.com/news/" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-google-aimode",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "TOOL",
+      "status": "published",
+      "featured": false,
+      "badge": "上班族必看",
+      "youtubeId": "rnxfwIeu8II",
+      "publishedAt": "2026-12-18",
+      "duration": "6:36",
+      "views": 12,
+      "stage": "免裝軟體提效",
+      "difficulty": "零基礎入門",
+      "title": "【推薦首選】當上班族好厭世？不用裝任何軟體！用免費「Google 搜尋 AI 模式」4 招把重複行政時間砍半",
+      "shortTitle": "免裝軟體！「Google 搜尋 AI 模式」4 招省半天",
+      "summary": "公司電腦不能裝軟體、不想綁信用卡？台灣已免費開放繁中「Google 搜尋 AI 模式」！專為零基礎上班族設計的 4 個行政省時神招＋3 條辦公室用 AI 安全底線。",
+      "xiaoyouQuote": "每天省下 30 分鐘重複行政雜務，一個月就多出 10 小時自由時間——打開 google.com/ai 就能零門檻起步！",
+      "highlights": [
+        "免安裝、免付費：打開 google.com/ai，10 位實習生同步並查官網、地圖與評論",
+        "4 大行政神招：尾牙聚餐多條件比較、廠商採購比價、拍照秒解英文故障碼、3 秒轉給主管的 LINE 回報",
+        "職場防翻車必看：3 條辦公室機密保護與 10 秒核對原始來源底線"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "當上班族超厭世？不用裝任何軟體把行政雜務砍半！" },
+        { "time": "00:08", "seconds": 8, "title": "什麼是免費「Google 搜尋 AI 模式」？跟「AI 摘要」差在哪？" },
+        { "time": "01:26", "seconds": 86, "title": "實戰 ①②：多條件找聚餐尾牙場地 × 廠商設備採購一次比價" },
+        { "time": "03:00", "seconds": 180, "title": "實戰 ③④：拍照秒解英文故障碼與單據 × 同頁 3 秒變身給主管的 LINE 回報" },
+        { "time": "04:23", "seconds": 263, "title": "職場防翻車必看：3 條辦公室用 AI 安全底線與能力邊界" },
+        { "time": "05:42", "seconds": 342, "title": "每天省 30 分鐘＝每月多 10 小時自由時間！以 AI 為師把時間留給自己" }
+      ],
+      "checklist": [],
+      "templateIds": [],
+      "resources": [
+        { "label": "立即開啟 Google 搜尋 AI 模式", "url": "https://google.com/ai" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-ace-music",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "COLAB",
+      "status": "published",
+      "featured": false,
+      "badge": "附一鍵程式碼",
+      "youtubeId": "izEK1bbnYRI",
+      "publishedAt": "2026-12-17",
+      "duration": "7:21",
+      "views": 82,
+      "stage": "開源 AI 音樂",
+      "difficulty": "零門檻一鍵跑",
+      "title": "【推薦首選】免費 Colab T4 就能跑！開源 AI 音樂神模 ACE-Music-V1-Flash 實測＋一鍵 ComfyUI 程式碼大公開",
+      "shortTitle": "Colab T4 跑開源 AI 音樂！附一鍵 ComfyUI 程式碼",
+      "summary": "免買五萬顯卡、免月費！用免費版 Google Colab Tesla T4（15GB VRAM）原生 ComfyUI 實測開源音樂神模 ACE-Music-V1-Flash，現場試聽三大曲風並開源繁中一鍵 Colab 筆記本！",
+      "xiaoyouQuote": "團隊直接把完整繁體中文一鍵 Colab 程式碼開源在 Lecture_Notebooks，點三下就能在免費 GPU 做出你的專屬音樂！",
+      "highlights": [
+        "免費 Google Colab T4 實測跑出 48 kHz 立體聲歌曲：華語流行 × 日系動漫 × Lo-Fi 三大曲風現場試聽",
+        "原生 ComfyUI 免裝第三方外掛，三步驟一鍵上手零程式門檻",
+        "商用授權紅綠燈一次看懂＋實測三大真實避雷限制",
+        "開源一鍵筆記本直接收錄於 AI-FREE-Team/Lecture_Notebooks"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "免費 Colab T4 就能跑開源 AI 音樂？（免顯卡免月費開場）" },
+        { "time": "00:09", "seconds": 9, "title": "ACE-Music-V1-Flash 核心規格＋「先寫樂譜再錄音」架構解密" },
+        { "time": "01:33", "seconds": 93, "title": "真實免費 Tesla T4 三大曲風現場試聽（華語流行 × 日系動漫 × Lo-Fi）" },
+        { "time": "03:34", "seconds": 214, "title": "免費 Google Colab T4 三步驟一鍵上手教學（零程式門檻）" },
+        { "time": "05:05", "seconds": 305, "title": "商用授權紅綠燈一次看懂＋實測三大真實避雷限制" },
+        { "time": "06:36", "seconds": 396, "title": "領取免費程式碼與加入自由團隊學習社群" }
+      ],
+      "checklist": [],
+      "templateIds": [],
+      "resources": [
+        { "label": "一鍵開啟 Google Colab 筆記本", "url": "https://colab.research.google.com/github/AI-FREE-Team/Lecture_Notebooks/blob/main/ACE_Music_V1_Flash_ComfyUI_Free_T4.ipynb" },
+        { "label": "Lecture_Notebooks GitHub 總庫", "url": "https://github.com/AI-FREE-Team/Lecture_Notebooks" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "tool-meta-muse",
+      "track": "tools",
+      "trackLabel": "趨勢工具實測",
+      "number": "TOOL",
+      "status": "published",
+      "featured": false,
+      "badge": "雲端免費分身",
+      "youtubeId": "7xujNWkU_Aw",
+      "publishedAt": "2026-12-11",
+      "duration": "6:12",
+      "views": 110,
+      "stage": "手機也能用",
+      "difficulty": "零基礎入門",
+      "title": "Meta Muse 台灣開放下載了！3 分鐘設定＋交辦任務實測：真的能當你的免費雲端分身？",
+      "shortTitle": "Meta Muse 台灣開放！3 分鐘設定＋安全開關實測",
+      "summary": "免翻牆體驗 Meta 免費 24 小時雲端專屬小電腦「Muse from Meta」！手把手教學 3 道必調安全開關、交辦任務 4 步驟公式、台灣 3 大生活範例，並老實盤點 3 大隱藏地雷。",
+      "xiaoyouQuote": "先別急著綁信用卡！把 3 道安全開關調好，再套用交辦任務 4 步驟公式，手機睡覺也能在背景幫你比價排行程。",
+      "highlights": [
+        "台灣官方免翻牆下載管道（防山寨 App 辨識）與 4 大功能區 10 秒看懂",
+        "新手必調 3 道安全開關＋交辦任務 4 步驟萬用公式",
+        "台灣 3 大實用範例：蝦皮網購比價、IG 珍藏轉旅遊行程表、每日晨間簡報",
+        "老實潑冷水：統整 PTT / Threads 網友實測 3 大隱藏地雷與首波限制"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "品牌片頭與開場：Meta Muse 台灣開放下載！關掉手機照樣幫你比價" },
+        { "time": "00:11", "seconds": 11, "title": "Muse 跟 ChatGPT 到底差在哪？雲端專屬小電腦＋免翻牆 30 秒下載" },
+        { "time": "01:08", "seconds": 68, "title": "先別亂綁信用卡！新手必調 3 道安全開關＋10 秒看懂 4 大功能區" },
+        { "time": "02:23", "seconds": 143, "title": "交辦任務 4 步驟公式 ＋ 台灣 3 大實用範例（網購 / 旅遊 / 晨間簡報）" },
+        { "time": "03:35", "seconds": 215, "title": "免費版夠用嗎？免費版 vs. 進階付費版省錢建議" },
+        { "time": "04:13", "seconds": 253, "title": "老實潑冷水！PTT / Threads 網友實測 3 大隱藏地雷與台灣首波限制" },
+        { "time": "05:21", "seconds": 321, "title": "下一步：加入自由團隊學習社群 ＋ 學會打造自己的 AI 軍團" }
+      ],
+      "checklist": [],
+      "templateIds": [],
+      "resources": [
+        { "label": "Meta Muse 官方網頁版", "url": "https://muse.ai" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "sci-finance-ai",
+      "track": "science",
+      "trackLabel": "AI 硬核科普",
+      "number": "科普 02",
+      "status": "published",
+      "featured": false,
+      "badge": "4.2 萬星解析",
+      "youtubeId": "O8_4vE_l0Hk",
+      "publishedAt": "2026-12-21",
+      "duration": "6:21",
+      "views": 204,
+      "stage": "金融 AI 科普",
+      "difficulty": "白話零門檻",
+      "title": "投資分析師快沒工作了嗎？Anthropic 破 4.2 萬星開源金融 AI 工作流解密：怎麼防瞎掰又防駭客偷改帳本？｜AI 科普",
+      "shortTitle": "華爾街震撼！4.2 萬星金融 AI 工作流白話解密",
+      "summary": "用「五星飯店廚房」與「收發室三道安全門」白話拆解 Anthropic 破 4.2 萬星開源金融專案：Skills ＋ Connectors ＋ Subagents 如何防數字瞎掰（[UNSOURCED] 紅章）又防駭客偷改帳本！",
+      "xiaoyouQuote": "AI 不是來淘汰專業工作者，而是把大家從「熬夜做表工」升級成懂得設計防線、審核品質的「AI 團隊總監」！",
+      "highlights": [
+        "10 秒聽懂企業級 Agent 三大積木：Skills（標準食譜）＋ Connectors（直連 12 家權威庫）＋ Subagents（分工隔離）",
+        "白話拆解 10 大金融 AI 代理：投研建模、Excel 活公式、總帳對帳、月底關帳與 KYC",
+        "防瞎掰核心機制：[UNSOURCED] 紅章驗證 ＋ 防駭客三道權限隔離安全門",
+        "所有上班族都能套用的思維升級：從執行苦工躍升為 AI 團隊總監"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "投資分析師快沒工作了嗎？Anthropic 破 4.2 萬星金融 AI 專案一次看懂！" },
+        { "time": "00:07", "seconds": 7, "title": "華爾街震撼！用「五星飯店廚房」10 秒聽懂 Skills ＋ Connectors ＋ Subagents" },
+        { "time": "01:18", "seconds": 78, "title": "白話地圖拆解 10 大金融代理＋Excel 活公式／總帳對帳實戰" },
+        { "time": "02:42", "seconds": 162, "title": "科普核心揭密：防瞎掰 [UNSOURCED] 紅章 ＋ 防駭客三道權限隔離安全門" },
+        { "time": "04:06", "seconds": 246, "title": "先潑點冷水！3 句台灣實話防雷 ＋ 投資分析師職場大洗牌" },
+        { "time": "05:35", "seconds": 335, "title": "給所有上班族的通用心法：從「熬夜做表工」升級成「AI 團隊總監」！" }
+      ],
+      "checklist": [],
+      "templateIds": [],
+      "resources": [
+        { "label": "Anthropic 開源金融專案 GitHub", "url": "https://github.com/anthropics/financial-services" }
+      ],
+      "keyComparison": null
+    },
+    {
+      "id": "sci-what-is-agent",
+      "track": "science",
+      "trackLabel": "AI 硬核科普",
+      "number": "科普 01",
+      "status": "published",
+      "featured": false,
+      "badge": "零背景秒懂",
+      "youtubeId": "vUtC5X9OMyA",
+      "publishedAt": "2026-12-16",
+      "duration": "6:03",
+      "views": 86,
+      "stage": "基礎白話科普",
+      "difficulty": "零基礎入門",
+      "title": "完全不懂電腦也聽得懂！什麼是 AI Agent？它跟 ChatGPT 到底差在哪？｜AI 科普",
+      "shortTitle": "零背景秒懂！什麼是 AI Agent？跟 ChatGPT 差在哪？",
+      "summary": "專為完全沒有軟體基礎、平常只滑手機的一般大眾設計！全程零專有名詞，用「食譜書 vs. 貼身大廚」與「週末帶全家去花蓮」兩個台灣生活比喻，6 分鐘徹底搞懂 AI Agent。",
+      "xiaoyouQuote": "聊天 AI 像「食譜書」只出一張嘴給建議；AI Agent 像「貼身大廚」能自己查網頁、遇公休自動轉彎，捲起袖子幫你把事做完！",
+      "highlights": [
+        "30 秒生活比喻：食譜書（ChatGPT）vs. 貼身大廚（AI Agent）一句話秒懂",
+        "「週末帶全家去花蓮」4 步驟拆解：遇到海鮮餐廳週六公休如何現場自動轉彎",
+        "純用手機超有感 3 大台灣場景：網購比價含運費、帶爸媽出遊看天氣換室內、整理帳單訊息",
+        "新手安心 3 守則與「說話萬用 3 要素」，認識人類確認關卡不怕亂刷卡"
+      ],
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "00 秒破題：AI Agent 不是更聰明的 ChatGPT！它們是完全不同的兩種幫手" },
+        { "time": "00:08", "seconds": 8, "title": "30 秒生活比喻：「食譜書」vs.「貼身大廚」一句話秒懂核心差異" },
+        { "time": "01:16", "seconds": 76, "title": "AI Agent 怎麼自己做事？用「週末帶全家去花蓮」拆解 4 個超簡單步驟" },
+        { "time": "01:58", "seconds": 118, "title": "最像真人的關鍵一步：遇到海鮮餐廳週六公休，看 AI Agent 現場自動轉彎！" },
+        { "time": "02:28", "seconds": 148, "title": "純用手機也超有感！台灣日常 3 大生活實戰（比價 / 帶爸媽出遊 / 整訊息）" },
+        { "time": "03:57", "seconds": 237, "title": "新手最怕的 3 件事：會不會亂刷卡？認識「人類確認關卡」" },
+        { "time": "04:38", "seconds": 278, "title": "安心 3 守則 ＋ 不用懂電腦！靠「說話萬用 3 要素」跨出第一步" }
+      ],
+      "checklist": [],
+      "templateIds": ["socratic-coach-prompt"],
+      "resources": [],
+      "keyComparison": null
+    }
+  ]
+}

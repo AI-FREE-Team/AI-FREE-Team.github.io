@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>學習資源｜AI . FREE Team</title>
+  <meta name="description" content="AI . FREE Team 學習資源總庫：十年 GitHub 開源專案、Lecture_Notebooks、繁體中文手寫資料集與 Skill Hub 實戰模組。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="學習資源｜AI . FREE Team">
+  <meta property="og:description" content="十年 GitHub 開源專案、一鍵 Colab 筆記本與 Skill Hub 實戰模組。">
+  <meta property="og:image" content="https://ai-free-team.github.io/assets/xiaoyou-host.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="./assets/af-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="opensource">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header-inner">
+        <div>
+          <div class="breadcrumb"><a href="./index.html">首頁</a><span>/</span><span>學習資源</span></div>
+          <h1 class="section-title">學習資源</h1>
+          <p class="section-desc">收錄 AI . FREE Team 自 2016 年起開源的 GitHub 專案、Colab 實作筆記本，以及可直接導入使用的 <code>SKILL.md</code>、<code>AGENTS.md</code> 與 <code>mcp_config.json</code> 實戰模組。</p>
+        </div>
+        <div class="inline-links">
+          <a href="#skill-hub" class="text-link">前往 Skill Hub ↓</a>
+          <a href="https://github.com/AI-FREE-Team/Lecture_Notebooks" target="_blank" rel="noopener" class="text-link">Lecture_Notebooks ↗</a>
+          <a href="https://github.com/AI-FREE-Team" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub 全部專案 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container split-columns">
+        <div class="split-col">
+          <span class="kicker">學習社群</span>
+          <h3>加入台灣 AI 自由學習社群</h3>
+          <p>與來自各產業的同好交流 Skill 實戰、Colab 範例與最新工具評測，也可以在粉絲專頁收看每天 60 秒精華 Reels。</p>
+          <div class="inline-links">
+            <a href="https://www.facebook.com/aifreeteam" target="_blank" rel="noopener" class="text-link">Facebook 官方粉專 ↗</a>
+            <a href="https://www.facebook.com/groups/AI.Free.Community/" target="_blank" rel="noopener" class="text-link">Facebook 學習社群 ↗</a>
+          </div>
+        </div>
+        <div class="split-col">
+          <span class="kicker" style="color:var(--free-green-ink);">企業服務</span>
+          <h3>將開源與實戰方法導入企業團隊</h3>
+          <p>若貴公司需要系統化的 AI 技術顧問、企業內訓或商業合作，歡迎前往企業方案頁了解合作流程。</p>
+          <a href="./solutions.html" class="text-link">查看企業方案 →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="metrics-strip" id="opensource-stats"></div>
+        <div class="section-header" style="margin-bottom:24px;">
+          <div>
+            <span class="kicker">GitHub 開源專案</span>
+            <h2 class="section-title">開源專案與實作筆記本</h2>
+          </div>
+        </div>
+        <div class="repos-grid" id="repos-grid"></div>
+      </div>
+    </section>
+
+    <!-- Merged Skill Hub Section -->
+    <section id="skill-hub" class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="kicker">Skill Hub · 實戰模組</span>
+            <h2 class="section-title">Skill Hub 實戰模組</h2>
+            <p class="section-desc">整理課程中實測跑通的 <code>SKILL.md</code>、<code>AGENTS.md</code>、<code>mcp_config.json</code> 與 <code>SOUL.md</code>，可直接複製或下載導入使用。</p>
+          </div>
+          <a href="./lessons.html?ep=ep03" class="text-link">觀看 EP03 教學 →</a>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs">
+            <button type="button" class="filter-chip js-tpl-cat active" data-cat="all">全部模組</button>
+            <button type="button" class="filter-chip js-tpl-cat" data-cat="mentor">AI 自學導師</button>
+            <button type="button" class="filter-chip js-tpl-cat" data-cat="automation">自動化工作流</button>
+            <button type="button" class="filter-chip js-tpl-cat" data-cat="rules">基礎原則</button>
+            <button type="button" class="filter-chip js-tpl-cat" data-cat="verification">查證與安全</button>
+          </div>
+          <input type="search" id="tpl-search" class="search-input" placeholder="搜尋模組關鍵字…">
+        </div>
+
+        <div class="skill-list" id="templates-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="./js/layout.js"></script>
+  <script src="./js/pages.js"></script>
+</body>
+</html>

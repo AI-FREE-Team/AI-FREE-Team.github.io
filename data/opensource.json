@@ -1,0 +1,91 @@
+{
+  "orgUrl": "https://github.com/AI-FREE-Team",
+  "stats": {
+    "years": "10+",
+    "repos": "23+",
+    "learners": "1,800+",
+    "videos": "15+"
+  },
+  "repositories": [
+    {
+      "name": "Lecture_Notebooks",
+      "title": "⭐ AI . FREE Lecture 官方一鍵實作筆記本總庫",
+      "description": "最新上線！專門收錄 YouTube《AI . FREE Lecture》各集一鍵開源 Google Colab 程式碼（如 ACE-Music-V1-Flash AI 音樂生成），零環境設定點三下就開跑。",
+      "stars": 1,
+      "forks": 0,
+      "language": "Google Colab / Jupyter",
+      "category": "最新影廳配套",
+      "url": "https://github.com/AI-FREE-Team/Lecture_Notebooks"
+    },
+    {
+      "name": "Traditional-Chinese-Handwriting-Dataset",
+      "title": "繁體中文手寫文字開源資料集",
+      "description": "AI . FREE Team 經典代表作！團隊開源建置的繁體中文手寫字元影像資料集，供電腦視覺研究與教學社群自由使用。",
+      "stars": 235,
+      "forks": 40,
+      "language": "Jupyter Notebook",
+      "category": "電腦視覺 / 開源資料",
+      "url": "https://github.com/AI-FREE-Team/Traditional-Chinese-Handwriting-Dataset"
+    },
+    {
+      "name": "Handwriting-Chinese-Characters-Recognition",
+      "title": "CNN 繁體中文手寫辨識實作",
+      "description": "搭配繁體中文手寫資料集，手把手以卷積神經網路（CNN）實作中文手寫字辨識模型。",
+      "stars": 36,
+      "forks": 4,
+      "language": "Jupyter Notebook",
+      "category": "深度學習實戰",
+      "url": "https://github.com/AI-FREE-Team/Handwriting-Chinese-Characters-Recognition"
+    },
+    {
+      "name": "Generative-AI-Industrial-Case-Study",
+      "title": "生成式 AI 產業應用案例教案實作模組",
+      "description": "聚焦產業真實落地的生成式 AI 教案與程式碼練習模組，協助企業與職場人將 AI 帶進業務流程。",
+      "stars": 23,
+      "forks": 4,
+      "language": "Python",
+      "category": "生成式 AI 產業落地",
+      "url": "https://github.com/AI-FREE-Team/Generative-AI-Industrial-Case-Study"
+    },
+    {
+      "name": "Python-Basics",
+      "title": "Python 零基礎互動式教學筆記",
+      "description": "專為跨領域與非資訊本科設計的 Python 入門教材，可直接搭配 Google Colab 零安裝練習。",
+      "stars": 18,
+      "forks": 3,
+      "language": "Jupyter Notebook",
+      "category": "零基礎入門",
+      "url": "https://github.com/AI-FREE-Team/Python-Basics"
+    },
+    {
+      "name": "Machine-Learning-Basic",
+      "title": "機器學習基礎實作（Colab 友善）",
+      "description": "涵蓋 NumPy、Pandas、Scikit-Learn 與資料視覺化的系統化機器學習教學範例，免建環境一鍵開跑。",
+      "stars": 13,
+      "forks": 3,
+      "language": "Jupyter Notebook",
+      "category": "資料科學 / 機器學習",
+      "url": "https://github.com/AI-FREE-Team/Machine-Learning-Basic"
+    },
+    {
+      "name": "TTS-AIGO",
+      "title": "語音合成技術實作（AIGO 專案）",
+      "description": "探索 AI 語音合成（Text-to-Speech）技術與實作流程，也是團隊跨足 AI 語音與虛擬講師「小悠」領域的重要基石。",
+      "stars": 13,
+      "forks": 3,
+      "language": "Jupyter Notebook",
+      "category": "語音 AI / TTS",
+      "url": "https://github.com/AI-FREE-Team/TTS-AIGO"
+    },
+    {
+      "name": "smol_llm_training_guide",
+      "title": "小型語言模型訓練指南",
+      "description": "深入理解大語言模型背後的訓練流程與實作指南，讓工程團隊親手掌握 LLM 關鍵原理。",
+      "stars": 1,
+      "forks": 0,
+      "language": "Guide",
+      "category": "LLM / 生成式 AI",
+      "url": "https://github.com/AI-FREE-Team/smol_llm_training_guide"
+    }
+  ]
+}

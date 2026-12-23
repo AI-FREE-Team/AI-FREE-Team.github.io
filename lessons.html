@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>線上學習｜AI . FREE Team</title>
+  <meta name="description" content="AI . FREE Team 線上學習專區：整合 Hahow 系統化 LLM 與 AI 課程，以及 YouTube 持續更新的實戰與科普影音。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="線上學習｜AI . FREE Team">
+  <meta property="og:description" content="整合 Hahow 系統化深度課程與 YouTube 持續更新的 AI Agent 實戰科普影音。">
+  <meta property="og:image" content="https://ai-free-team.github.io/assets/hahow-llm-agent.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="./assets/af-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="lessons">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header-inner">
+        <div>
+          <div class="breadcrumb"><a href="./index.html">首頁</a><span>/</span><span>線上學習</span></div>
+          <h1 class="section-title">線上學習</h1>
+          <p class="section-desc">整合 Hahow 系統化深度課程與 YouTube 持續更新的實戰科普影音，協助你從打穩基礎到掌握最新 AI 應用。</p>
+        </div>
+        <div class="inline-links">
+          <a href="#hahow-courses" class="text-link">Hahow 系統化課程 ↓</a>
+          <a href="#theater-anchor" class="text-link">YouTube 實戰影音 ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hahow Structured AI & LLM Agent Courses (Top Featured Section) -->
+    <section id="hahow-courses" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="kicker">Hahow 好學校 · 系統化深度課程</span>
+            <h2 class="section-title">Hahow 線上系統化課程</h2>
+            <p class="section-desc">若你希望透過逾 20 小時完整課綱、專案實作與講師解惑系統化打底 AI 與 LLM Agent 開發，歡迎參考團隊在 Hahow 開設的專精課程。</p>
+          </div>
+          <a href="https://hahow.in/@60b44143b8d86238a9dae038" target="_blank" rel="noopener" class="text-link">前往 Hahow 講師主頁 ↗</a>
+        </div>
+        <div class="hahow-grid" id="hahow-courses-grid"></div>
+      </div>
+    </section>
+
+    <section id="theater-anchor" class="section section-subtle">
+      <div class="container">
+        <div class="section-header" style="margin-bottom:28px;">
+          <div>
+            <span class="kicker">YouTube · AI . FREE Lecture</span>
+            <h2 class="section-title">YouTube 實戰與科普影音</h2>
+            <p class="section-desc">點選任一影片即可開啟劇院播放與章節時間軸跳轉，亦歡迎前往 YouTube 訂閱頻道參與討論。</p>
+          </div>
+          <a href="https://www.youtube.com/@AI.FreeTeam?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-primary btn-sm">訂閱 YouTube 頻道 ↗</a>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="track-nav" id="track-tabs" role="tablist" aria-label="影音系列分類"></div>
+          <div class="gallery-controls">
+            <input type="search" id="video-search" class="search-input" placeholder="搜尋影片關鍵字…" style="min-width:200px;">
+            <select id="video-sort" class="sort-select" aria-label="排序方式">
+              <option value="latest">最新發布</option>
+              <option value="popular">熱門精選</option>
+              <option value="series">系列順序</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="video-grid-3" id="video-catalog-grid"></div>
+
+        <div class="load-more-row" id="gallery-footer-row">
+          <span id="gallery-count-label" class="mono" style="font-size:0.8rem;color:var(--ink-muted);"></span>
+          <div class="inline-links">
+            <button type="button" id="video-load-more" class="btn btn-secondary btn-sm" style="display:none;">載入更多影片</button>
+            <a href="./solutions.html" class="text-link">企業團隊客製內訓方案 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Video Theater Lightbox Modal -->
+  <div class="video-modal-backdrop" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="video-modal-panel">
+      <div class="video-modal-bar">
+        <div class="meta-inline" id="video-modal-meta"></div>
+        <div class="inline-links" style="gap:12px;">
+          <a id="video-modal-yt-top" href="#" target="_blank" rel="noopener" class="text-link" style="font-size:0.82rem;">在 YouTube 開啟 ↗</a>
+          <button type="button" id="close-video-modal" class="btn btn-secondary btn-icon" aria-label="關閉影片視窗">×</button>
+        </div>
+      </div>
+
+      <div class="video-modal-body">
+        <div>
+          <div class="video-frame-shell" id="video-frame-shell"></div>
+          <div id="video-modal-detail"></div>
+        </div>
+        <aside class="video-modal-chapters" aria-label="章節時間軸">
+          <h4>章節時間軸（點擊跳轉）</h4>
+          <div id="video-modal-chapters-list"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="./js/layout.js"></script>
+  <script src="./js/pages.js"></script>
+</body>
+</html>
