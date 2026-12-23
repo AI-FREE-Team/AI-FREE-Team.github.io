@@ -82,6 +82,14 @@ img {
   display: block;
 }
 
+h1, h2, h3, h4, .dir-title {
+  text-wrap: balance;
+}
+
+p, .dir-desc {
+  text-wrap: pretty;
+}
+
 code {
   font-family: var(--font-mono);
   font-size: 0.88em;
@@ -1892,6 +1900,15 @@ code {
   .section-desc {
     font-size: 0.9rem;
     line-height: 1.7;
+  }
+  .hahow-item h3 {
+    font-size: 1.08rem;
+  }
+  .video-item h3,
+  .skill-entry h3,
+  .source-row h3 {
+    font-size: 0.96rem;
+    line-height: 1.45;
   }
   .hero-actions {
     gap: 14px;
